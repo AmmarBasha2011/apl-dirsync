@@ -1,20 +1,20 @@
 {
-  "name": "dirsync",
-  "package": "dirsync",
-  "version": "1.0.0",
-  "title": "مكتبة dirsync — مكتبة dirsync للغة APL للغة APL",
-  "description": "مكتبة dirsync للغة APL. كلمات عربية للغة APL تلف حزمة dirsync.",
-  "entry": "dirsync_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dirsync"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dirsync"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dirsync"
+ "name": "dirsync",
+ "package": "dirsync",
+ "version": "1.0.0",
+ "title": "مكتبة dirsync للغة APL",
+ "description": "مكتبة dirsync للغة APL. كلمات عربية للغة APL تلف حزمة dirsync.",
+ "entry": "dirsync_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dirsync"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dirsync"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dirsync"
 }
