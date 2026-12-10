@@ -3,7 +3,7 @@
  "package": "dirsync",
  "version": "1.0.0",
  "title": "مكتبة dirsync للغة APL",
- "description": "مكتبة dirsync للغة APL. كلمات عربية للغة APL تلف حزمة dirsync.",
+ "description": "مزامنة أشجار المجلدات بأسماء عربية: قراءة الوسائط وملفات الإعداد.",
  "entry": "dirsync_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
